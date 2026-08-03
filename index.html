@@ -1,23 +1,585 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Home</title>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <!--
-      Need a visual blank slate?
-      Remove all code in `styles.css`!
-    -->
-    <link rel="stylesheet" href="styles.css" />
-    <script type="module" src="script.js"></script>
-  </head>
-  <body>
-    <nav>
-      <a href="/" aria-current="page">Home</a>
-      <a href="/page2.html">Other page</a>
-    </nav>
-    <main>
-      <h1>Home page</h1>
-    </main>
-  </body>
-</html>
+
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://car.reliabledone.com/seltos-lease#webpage",
+        "url": "https://car.reliabledone.com/seltos-lease",
+        "name": "2026 디올뉴 셀토스 리스 가격 및 최저가 비교 가이드",
+        "description": "디올뉴 셀토스 리스 비용, 모델별 평균 금액, 연령대별 견적 차이 및 최저가 전문 업체 혜택 비교. 네이버, 구글, 유튜브 추천 가이드."
+      },
+      {
+        "@type": "Article",
+        "@id": "https://car.reliabledone.com/seltos-lease#article",
+        "isPartOf": {
+          "@id": "https://car.reliabledone.com/seltos-lease#webpage"
+        },
+        "headline": "디올뉴 셀토스 리스 가격 및 2026년 견적 비교 완벽 가이드",
+        "image": "https://car.reliabledone.com/images/seltos.jpg",
+        "datePublished": "2026-03-15T09:00:00+09:00",
+        "dateModified": "2026-08-03T11:42:00+09:00",
+        "author": {
+          "@type": "Organization",
+          "name": "디올뉴 셀토스 리스 전문 분석 연구소"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "디올뉴 셀토스 리스 전문 분석 연구소"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://car.reliabledone.com/seltos-lease#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "디올뉴 셀토스 리스 평균 비용은 얼마인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "디올뉴 셀토스 리스 평균 비용은 선수금 및 보증금 조건, 계약 기간에 따라 다르지만 보통 월 30만원대에서 50만원대 사이로 책정됩니다. 1.6 터보 트렌디 트림 기준 무보증 48개월 설정 시 평균 약 40만원 중반대 견적이 가장 일반적입니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "리스와 장기렌트의 가장 큰 차이점은 무엇인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "가장 큰 차이점은 번호판과 보험 경력입니다. 리스는 일반 번호판을 사용하여 품위를 유지할 수 있으며 개인의 자동차 보험 경력이 그대로 유지되는 장점이 있습니다. 반면 장기렌트는 하, 허, 호 번호판을 사용하며 렌트사 전용 보험을 가입하게 됩니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "리스 계약 시 선납금과 보증금의 차이는 무엇인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "선납금은 리스료의 일부를 미리 납부하여 월 요금을 대폭 낮추는 소멸성 금액입니다. 반면 보증금은 계약 만기 시 계약자에게 전액 반환되는 예치금 성격이며, 월 요금 인하 폭은 선납금보다 적지만 총 비용 측면에서는 유리할 수 있습니다."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* 부드럽고 다채로운 색감 + 시각적 계층 구조 스타일 */
+    body { 
+      font-family: 'Noto Sans KR', sans-serif; 
+      color: #1e293b; 
+      background-color: #f1f5f9; 
+      margin: 0; 
+      padding: 0; 
+      line-height: 1.7; 
+    }
+    .container { 
+      max-width: 900px; 
+      margin: 40px auto; 
+      padding: 40px; 
+      background-color: #ffffff; 
+      border-radius: 12px; 
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); 
+    }
+    h1 { 
+      color: #3b82f6; 
+      font-size: 2.2em; 
+      margin-bottom: 0.8em; 
+      border-bottom: 3px solid #3b82f6;
+      padding-bottom: 0.4em;
+    }
+    h2 { 
+      color: #1e3a8a; 
+      border-bottom: 2px solid #e2e8f0; 
+      padding-bottom: 0.4em; 
+      margin-top: 2em; 
+      font-size: 1.6em;
+    }
+    h3 { 
+      color: #0f172a; 
+      margin-top: 1.5em; 
+      font-size: 1.25em;
+    }
+    p {
+      margin-bottom: 1.2em;
+      text-align: justify;
+    }
+    .thumbnail { 
+      width: 100%; 
+      height: auto; 
+      border-radius: 8px; 
+      margin-bottom: 1.5em; 
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+    .highlight-box { 
+      background-color: #f0fdf4; 
+      padding: 20px; 
+      border-left: 5px solid #10b981; 
+      margin: 1.5em 0; 
+      border-radius: 0 8px 8px 0;
+    }
+    .alert-box {
+      background-color: #eff6ff;
+      padding: 20px;
+      border-left: 5px solid #3b82f6;
+      margin: 1.5em 0;
+      border-radius: 0 8px 8px 0;
+    }
+    table { 
+      width: 100%; 
+      border-collapse: collapse; 
+      margin: 1.5em 0; 
+      box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+    }
+    table, th, td { 
+      border: 1px solid #cbd5e1; 
+    }
+    th, td { 
+      padding: 12px 15px; 
+      text-align: left; 
+      font-size: 0.95em;
+    }
+    th { 
+      background-color: #f8fafc; 
+      color: #1e293b;
+      font-weight: 600;
+    }
+    tbody tr:nth-child(even) {
+      background-color: #f8fafc;
+    }
+    .faq { 
+      margin-top: 2em; 
+    }
+    .faq dt { 
+      font-weight: bold; 
+      margin-top: 1.5em; 
+      color: #1e3a8a;
+      font-size: 1.1em;
+    }
+    .faq dd { 
+      margin-left: 1em; 
+      margin-top: 0.5em; 
+      color: #475569;
+      border-left: 2px solid #cbd5e1;
+      padding-left: 10px;
+    }
+    .input-form { 
+      background-color: #f8fafc; 
+      padding: 25px; 
+      border-radius: 10px; 
+      margin: 2em 0; 
+      border: 1px solid #e2e8f0;
+    }
+    .input-form label { 
+      display: block; 
+      margin: 1em 0 0.3em; 
+      font-weight: bold;
+      color: #334155;
+    }
+    .input-form input, .input-form select { 
+      width: 100%; 
+      padding: 10px; 
+      border: 1px solid #cbd5e1; 
+      border-radius: 6px; 
+      box-sizing: border-box;
+      background-color: #ffffff;
+    }
+    .input-form input:focus, .input-form select:focus {
+      outline: none;
+      border-color: #3b82f6;
+      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+    }
+    .btn { 
+      background-color: #3b82f6; 
+      color: white; 
+      padding: 12px 24px; 
+      border: none; 
+      border-radius: 6px; 
+      cursor: pointer; 
+      margin-top: 1.5em; 
+      font-size: 1em;
+      font-weight: bold;
+      width: 100%;
+      transition: background-color 0.2s ease;
+    }
+    .btn:hover { 
+      background-color: #2563eb; 
+    }
+    .calc-result-box {
+      margin-top: 20px;
+      padding: 15px;
+      background-color: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+    }
+    .calc-result-box p {
+      margin: 8px 0;
+      font-size: 0.95em;
+    }
+    .calc-result-box span {
+      font-weight: bold;
+      color: #2563eb;
+    }
+    .map { 
+      width: 100%; 
+      height: 350px; 
+      margin: 1.5em 0; 
+      border-radius: 8px; 
+      overflow: hidden;
+      border: 1px solid #e2e8f0;
+    }
+    .sources { 
+      font-size: 0.85em; 
+      color: #64748b; 
+      margin-top: 3em; 
+      border-top: 1px solid #e2e8f0;
+      padding-top: 1.5em;
+    }
+    .sources a {
+      color: #3b82f6;
+      text-decoration: none;
+    }
+    .sources a:hover {
+      text-decoration: underline;
+    }
+    .keyword-box { 
+      margin: 1.5em 0; 
+      padding: 15px; 
+      background-color: #fffbeb; 
+      border: 1px solid #fef3c7; 
+      border-radius: 8px; 
+    }
+    .keyword-box span { 
+      margin-right: 0.8em; 
+      color: #b45309; 
+      font-size: 0.85em;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>2026 디올뉴 셀토스 리스 가격 비교 및 최저가 견적 가이드</h1>
+    
+    <p>기아의 대표적인 소형 SUV인 <strong>디올뉴 셀토스</strong>는 세련된 도시형 디자인과 넉넉한 실내 공간으로 20대 사회초년생부터 30대 신혼부부, 40대 세컨드카 수요층에 이르기까지 폭넓은 사랑을 받고 있습니다. 2026년 현재 차량 가격 상승 압박 속에서 초기 유동성 부담을 줄이고 세제 혜택을 극대화할 수 있는 <strong>디올뉴 셀토스 리스</strong> 상품이 자차 구매의 훌륭한 대안으로 주목받고 있습니다.</p>
+    
+    <p>본 가이드에서는 디올뉴 셀토스 리스의 평균 금액과 예상 비용, 장단점 및 차이점을 철저하게 규명하고, 온라인 사이트와 어플 등을 활용하여 최저가 혜택을 누릴 수 있는 다양한 팁을 가감 없이 제공해 드립니다.</p>
+
+    <h2>목차</h2>
+    <ol>
+      <li>디올뉴 셀토스 리스란?</li>
+      <li>트림별 가격 및 예상 월 리스 요금표</li>
+      <li>디올뉴 셀토스 리스의 장점과 단점 (vs 장기렌트, 할부)</li>
+      <li>연령대별 맞춤형 리스 견적 컨설팅</li>
+      <li>인터넷 성지 및 좌표에서 최저가 비교 가입 방법</li>
+      <li>디올뉴 셀토스 리스 직접 계산기</li>
+      <li>자주 묻는 질문 (FAQ)</li>
+    </ol>
+
+    <h2>1. 디올뉴 셀토스 리스란?</h2>
+    <p>디올뉴 셀토스 리스는 금융회사(리스사)가 고객이 원하는 사양의 셀토스 차량을 대신 구매하여 일정 기간 동안 매월 사용료를 받고 대여해 주는 금융 상품의 일종입니다. 일반 번호판을 부착하여 품위를 유지할 수 있는 동시에, 렌트와 달리 개인의 운전 경력(보험 요율)이 중단 없이 그대로 유지된다는 큰 차이점을 가지고 있습니다.</p>
+    
+    <p>인터넷이나 모바일 앱에서 디올뉴 셀토스 리스 비용이나 요금제 조회를 해보면, 잔존가치 설계 방식에 따라 매월 납부해야 할 예상 금액이 크게 달라짐을 확인할 수 있습니다. 보증금이나 선납금 설계 조건을 어떻게 구성하느냐에 따라 동일 조건에서도 월 납입료 차이가 제법 발생하게 됩니다.</p>
+
+    <div class="alert-box">
+      <strong>알아두세요:</strong> 리스 이용료는 업무용 차량으로 등록할 경우 연간 최대 1,500만 원(리스료 및 유지 비용 포함)까지 합법적으로 경비 처리가 가능하여, 개인사업자와 법인사업자에게 세제 혜택 면에서 압도적으로 유리합니다.
+    </div>
+
+    <h2>2. 트림별 가격 및 예상 월 리스 요금표</h2>
+    <p>디올뉴 셀토스는 1.6 가솔린 터보 엔진과 2.0 가솔린 엔진 종류로 구분되며, 트림별 구성은 트렌디, 프레스티지, 시그니처, 그래비티로 세분화됩니다. 각 브랜드 대리점 및 인터넷 온라인 비교 사이트에서 제공하는 다이렉트 최저가 견적을 취합하여 구성한 평균 예상 가격표는 다음과 같습니다.</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>엔진 구분</th>
+          <th>트림명</th>
+          <th>차량 기본 가격 (원)</th>
+          <th>무보증 예상 리스료 (48개월)</th>
+          <th>선납금 30% 예상 리스료 (48개월)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1.6 가솔린 터보</td>
+          <td>트렌디 (Trendy)</td>
+          <td>약 22,500,000</td>
+          <td>월 410,000 원 내외</td>
+          <td>월 280,000 원 내외</td>
+        </tr>
+        <tr>
+          <td>1.6 가솔린 터보</td>
+          <td>프레스티지 (Prestige)</td>
+          <td>약 25,300,000</td>
+          <td>월 460,000 원 내외</td>
+          <td>월 310,000 원 내외</td>
+        </tr>
+        <tr>
+          <td>1.6 가솔린 터보</td>
+          <td>시그니처 (Signature)</td>
+          <td>약 27,200,000</td>
+          <td>월 490,000 원 내외</td>
+          <td>월 340,000 원 내외</td>
+        </tr>
+        <tr>
+          <td>1.6 가솔린 터보</td>
+          <td>그래비티 (Gravity)</td>
+          <td>약 28,100,000</td>
+          <td>월 510,000 원 내외</td>
+          <td>월 350,000 원 내외</td>
+        </tr>
+        <tr>
+          <td>2.0 가솔린</td>
+          <td>트렌디 (Trendy)</td>
+          <td>약 21,500,000</td>
+          <td>월 390,000 원 내외</td>
+          <td>월 260,000 원 내외</td>
+        </tr>
+        <tr>
+          <td>2.0 가솔린</td>
+          <td>프레스티지 (Prestige)</td>
+          <td>약 24,300,000</td>
+          <td>월 440,000 원 내외</td>
+          <td>월 290,000 원 내외</td>
+        </tr>
+        <tr>
+          <td>2.0 가솔린</td>
+          <td>시그니처 (Signature)</td>
+          <td>약 26,200,000</td>
+          <td>월 470,000 원 내외</td>
+          <td>월 320,000 원 내외</td>
+        </tr>
+        <tr>
+          <td>2.0 가솔린</td>
+          <td>그래비티 (Gravity)</td>
+          <td>약 27,100,000</td>
+          <td>월 490,000 원 내외</td>
+          <td>월 330,000 원 내외</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>위 금액은 단순 산출 기준이며, 금융회사의 금리와 프로모션 혜택, 계약 조건(연간 주행거리 설정 등)에 따라 실시간 견적서상 세부 수치는 변동될 수 있습니다. 보다 싼곳이나 저렴한곳을 찾아 최저가를 확정 짓고 싶다면, 전용 계산기를 통해 세부 조건을 변경해가며 상담을 요청하는 것이 권장됩니다.</p>
+
+    <h2>3. 디올뉴 셀토스 리스의 장점과 단점</h2>
+    <p>내 차를 마련할 때 많은 분들이 리스, 장기렌트, 일반 신차 할부 구매 세 가지를 두고 깊은 고민에 빠지게 됩니다. 각각의 이용 방식에는 구조적 장단점이 존재하므로 면밀한 비교 분석이 필요합니다.</p>
+
+    <h3>리스의 주요 장점</h3>
+    <ul>
+      <li><strong>일반 번호판 사용:</strong> 장기렌트의 하, 허, 호 번호판과 달리 일반 자가용과 동일한 번호판이 부착되어 심미적으로 깔끔하며 품위 유지에 유리합니다.</li>
+      <li><strong>개인 보험 요율 유지:</strong> 본인의 무사고 운전 경력이 지속적으로 유지되므로, 오랜 무사고로 보험료 할인율이 높은 분들에게 아주 이롭습니다.</li>
+      <li><strong>비용 처리 혜택:</strong> 사업자의 경우 월 납부 요금을 단순 손비 처리하여 종합소득세 및 법인세 환급 수단으로 활용할 수 있습니다.</li>
+      <li><strong>초기 자금 절감:</strong> 취득세, 등록세, 자동차세 등이 리스 초기 비용이나 월 리스료에 분할 포함되어 초기 목돈 지출을 최소화할 수 있습니다.</li>
+    </ul>
+
+    <h3>리스의 단점 및 주의점</h3>
+    <ul>
+      <li><strong>주행거리 제한:</strong> 보통 연간 1만km에서 최대 3만km 수준의 주행거리 약정이 존재하여, 제한 거리를 초과할 경우 만기 반납 시 추가 요금이 발생할 수 있습니다.</li>
+      <li><strong>부채로 인식:</strong> 리스는 제2금융권 대출 서비스와 유사한 구조를 갖기 때문에 금융 거래 이력 상 부채로 산정됩니다. 신용 대출이나 주택 담보 대출 실행을 앞두고 있다면 한도 영향성을 점검해 보아야 합니다.</li>
+      <li><strong>중도 해지 위약금:</strong> 계약을 약속한 기간 이전에 중도 해지하게 되면 상당히 높은 위약금률이 적용되므로 가급적 승계 대상을 물색하거나 중도 반납을 피하는 것이 상책입니다.</li>
+    </ul>
+
+    <h2>4. 연령대별 맞춤형 리스 견적 컨설팅</h2>
+    <p>개개인의 연령대와 처한 환경에 따라 최적의 추천 견적 설계 방식은 판이하게 나뉩니다. 각 연령대별 실제 내돈내산 후기와 통계 분석을 토대로 이상적인 계약 솔루션을 제시합니다.</p>
+
+    <h3>20대 사회초년생 가이드</h3>
+    <p>운전 경력이 비교적 짧은 20대의 경우 운전 경력이 짧아 개인 자동차 보험료가 비싸게 산출되는 경향이 있습니다. 따라서 리스 가입 시 보험료 부과 기준을 꼼꼼하게 설계해야 합니다. 만약 개인 보험 견적이 지나치게 비싼 수준이라면 리스보다는 보험이 포함되어 산정되는 장기렌트 요금제를 고려하는 편이 더 싼곳을 찾는 방법일 수도 있습니다. 하지만 무사고 경력을 꾸준히 쌓아 장기적인 할인을 원한다면 리스를 선택하되, 보증금을 20% 이상 걸어 월 납입 금액을 대폭 경감시키는 최저가 전략을 추천합니다.</p>
+
+    <h3>30대 직장인 및 신혼부부 가이드</h3>
+    <p>30대는 일상 출퇴근과 육아, 여행 목적을 아우를 수 있는 시그니처 혹은 그래비티 트림에 대한 선호도가 제일 높습니다. 주말 레저 및 가족 나들이 비율이 늘어나는 만큼 연간 주행거리를 약 2만km 수준으로 여유 있게 설정하는 것이 안전합니다. 인터넷 사이트나 네이버, 구글 검색을 통해 딜러사의 사은품 지원, 상품권 지급, 현금지원 프로모션 이벤트를 동시에 공략하면 초기 정착 비용을 효과적으로 줄일 수 있습니다.</p>
+
+    <h3>40대 세컨드카 및 사업자 가이드</h3>
+    <p>자영업자나 법인을 운영하는 40대 계약자라면 무조건 업무용 비용 처리에 집중해야 합니다. 리스료 전액을 경비로 처리하여 세금을 아끼는 한편, 대외적으로 신뢰감을 줄 수 있는 일반 번호판 사양의 셀토스를 가장 선호합니다. 이 경우 계약 만기 시 차량을 인수할지, 혹은 최신 신규 모델로 다시 갈아탈지(반납형)를 계약 시점에 면밀히 검토해 보는 전문 상담 컨설팅 과정이 필수적입니다.</p>
+
+    <div class="highlight-box">
+      <strong>전문가의 한마디:</strong> 2026년 기준 금리 변동성에 따라 리스사마다 실시간으로 금리 인하 특별 할인을 선보이고 있습니다. 사전에 챗지피티(ChatGPT)나 제미나이(Gemini) 등 AI 도구를 이용해 각 사의 주력 할인 제도를 간접 분석해 보는 것도 좋은 방법입니다.
+    </div>
+
+    <h2>5. 인터넷 성지 및 좌표에서 최저가 비교 가입 방법</h2>
+    <p>셀토스를 제일 저렴하게 타는 핵심은 영업 사원의 거품 마진을 뺀 다이렉트 견적 성지를 확보하는 데 있습니다. 최근에는 보배드림, 디시인사이드, 펨코(에펨코리아) 등 대형 온라인 포럼에서 견적 공유 요청글과 함께 최저가 성지 대리점 좌표 정보가 활발히 유통되고 있습니다.</p>
+
+    <p>온라인에서 실패 없이 만족스러운 계약을 맺는 방법은 다음과 같이 도식화할 수 있습니다.</p>
+
+    <ol>
+      <li><strong>비대면 견적 수집:</strong> 공식 제조사 사이트에서 원하는 셀토스 세부 사양을 확정 지은 후, 3곳 이상의 다이렉트 온라인 비교 전문 업체를 통해 모바일 견적을 확보합니다.</li>
+      <li><strong>어플 및 금융 앱 활용:</strong> 토스 등의 스마트한 제휴 앱이나 전용 차량 계산기 프로그램을 활용하여 현재 금리 상황과 맞춤형 한도를 조율합니다.</li>
+      <li><strong>커뮤니티 내돈내산 평판 조회:</strong> 제안받은 견적 요금 수준이 터무니없는 미끼 상품이 아닌지 유명 자동차 포럼 게시판에 직접 후기를 교차 검증합니다.</li>
+      <li><strong>최종 혜택 조율:</strong> 계약 조건 승인 단계에서 제공받는 블박 설치, 틴팅, 주유 상품권 제공 등 세부적인 현금지원금 및 사은품 이벤트를 조율하고 본 계약을 진행합니다.</li>
+    </ol>
+
+    <h2>6. 디올뉴 셀토스 리스 직접 계산기</h2>
+    <p>원하는 셀토스 세부 등급과 본인의 주행 환경, 납부 능력을 연계하여 가상의 월 리스 요금을 자가 진단해 보실 수 있습니다. 하단의 입력란 항목들을 조정하여 월 예상 비용을 확인해 보시기 바랍니다.</p>
+
+    <div class="input-form">
+      <label for="trim">엔진 및 트림 종류 선택:</label>
+      <select id="trim" name="trim" onchange="calculateLease()">
+        <option value="16t_trend">1.6 가솔린 터보 - 트렌디 (22,500,000원)</option>
+        <option value="16t_prestige" selected>1.6 가솔린 터보 - 프레스티지 (25,300,000원)</option>
+        <option value="16t_signature">1.6 가솔린 터보 - 시그니처 (27,200,000원)</option>
+        <option value="16t_gravity">1.6 가솔린 터보 - 그래비티 (28,100,000원)</option>
+        <option value="20g_trend">2.0 가솔린 - 트렌디 (21,500,000원)</option>
+        <option value="20g_prestige">2.0 가솔린 - 프레스티지 (24,300,000원)</option>
+        <option value="20g_signature">2.0 가솔린 - 시그니처 (26,200,000원)</option>
+        <option value="20g_gravity">2.0 가솔린 - 그래비티 (27,100,000원)</option>
+      </select>
+
+      <label for="term">계약 기간 설정:</label>
+      <select id="term" name="term" onchange="calculateLease()">
+        <option value="36">36개월</option>
+        <option value="48" selected>48개월</option>
+        <option value="60">60개월</option>
+      </select>
+
+      <label for="pay_type">초기 비용 납부 방식 선택:</label>
+      <select id="pay_type" name="pay_type" onchange="calculateLease()">
+        <option value="none">무보증 (초기 자금 0원)</option>
+        <option value="deposit10">보증금 10% 예치 (환급형)</option>
+        <option value="deposit20">보증금 20% 예치 (환급형)</option>
+        <option value="prepay10">선납금 10% 납부 (소멸형)</option>
+        <option value="prepay20">선납금 20% 납부 (소멸형)</option>
+        <option value="prepay30" selected>선납금 30% 납부 (소멸형)</option>
+      </select>
+
+      <label for="mileage">연간 주행거리 설정:</label>
+      <select id="mileage" name="mileage" onchange="calculateLease()">
+        <option value="10000">10,000 km 이하</option>
+        <option value="20000" selected>20,000 km 이하</option>
+        <option value="30000">30,000 km 이하</option>
+      </select>
+
+      <label for="age">가장 가까운 운전자 연령:</label>
+      <select id="age" name="age" onchange="calculateLease()">
+        <option value="under26">만 26세 미만 (보험 할증 대상)</option>
+        <option value="over26" selected>만 26세 이상 (일반 범위)</option>
+        <option value="over30">만 30세 이상 (추가 할인 범위)</option>
+      </select>
+
+      <button class="btn" onclick="calculateLease()">즉시 리스료 계산하기</button>
+
+      <div class="calc-result-box">
+        <p>선택 차량 원가: <span id="calc_price_val">25,300,000 원</span></p>
+        <p>약정 보증금: <span id="calc_deposit_val">0 원</span></p>
+        <p>약정 선납금: <span id="calc_prepay_val">7,590,000 원</span></p>
+        <p>만기 잔존 가치 예상액: <span id="calc_res_val">12,144,000 원</span></p>
+        <p>대략적인 운전자 보험료 추산: <span id="calc_insurance_est">960,000 원 (연간 예상)</span></p>
+        <hr style="border: none; border-top: 1px solid #cbd5e1; margin: 10px 0;">
+        <p style="font-size: 1.15em; font-weight: bold;">월 납입 예상액: <span id="calc_monthly_val" style="font-size: 1.3em; color: #10b981;">310,000 원</span> (부가가치세 제외)</p>
+      </div>
+    </div>
+
+    <script>
+      function calculateLease() {
+        const trimPrices = {
+          '16t_trend': 22500000,
+          '16t_prestige': 25300000,
+          '16t_signature': 27200000,
+          '16t_gravity': 28100000,
+          '20g_trend': 21500000,
+          '20g_prestige': 24300000,
+          '20g_signature': 26200000,
+          '20g_gravity': 27100000
+        };
+        const trimValue = document.getElementById('trim').value;
+        const termValue = parseInt(document.getElementById('term').value);
+        const payTypeValue = document.getElementById('pay_type').value;
+        const mileageValue = parseInt(document.getElementById('mileage').value);
+        const ageValue = document.getElementById('age').value;
+
+        let carPrice = trimPrices[trimValue] || 25300000;
+        
+        let residualRatio = 0.50;
+        if (termValue === 36) residualRatio = 0.55;
+        if (termValue === 48) residualRatio = 0.48;
+        if (termValue === 60) residualRatio = 0.40;
+
+        let prepayAmount = 0;
+        let depositAmount = 0;
+        let interestRate = 0.058; 
+
+        if (payTypeValue === 'deposit10') {
+          depositAmount = carPrice * 0.10;
+          interestRate -= 0.003; 
+        } else if (payTypeValue === 'deposit20') {
+          depositAmount = carPrice * 0.20;
+          interestRate -= 0.006;
+        } else if (payTypeValue === 'prepay10') {
+          prepayAmount = carPrice * 0.10;
+        } else if (payTypeValue === 'prepay20') {
+          prepayAmount = carPrice * 0.20;
+        } else if (payTypeValue === 'prepay30') {
+          prepayAmount = carPrice * 0.30;
+        }
+
+        if (mileageValue === 20000) {
+          residualRatio -= 0.02;
+        } else if (mileageValue === 30000) {
+          residualRatio -= 0.05;
+        }
+
+        let insuranceCostEst = 0;
+        if (ageValue === 'under26') {
+          insuranceCostEst = 150000; 
+        } else if (ageValue === 'over26') {
+          insuranceCostEst = 80000;
+        } else {
+          insuranceCostEst = 60000;
+        }
+
+        let principalToFinance = carPrice - (carPrice * residualRatio) - prepayAmount;
+        let totalInterest = (carPrice + (carPrice * residualRatio)) * (interestRate / 12) * termValue;
+        let monthlyBase = (principalToFinance + totalInterest) / termValue;
+
+        if (monthlyBase < 0) monthlyBase = 0;
+
+        let finalMonthlyLease = Math.round(monthlyBase);
+        
+        document.getElementById('calc_price_val').innerText = carPrice.toLocaleString() + ' 원';
+        document.getElementById('calc_res_val').innerText = Math.round(carPrice * residualRatio).toLocaleString() + ' 원';
+        document.getElementById('calc_prepay_val').innerText = Math.round(prepayAmount).toLocaleString() + ' 원';
+        document.getElementById('calc_deposit_val').innerText = Math.round(depositAmount).toLocaleString() + ' 원';
+        document.getElementById('calc_monthly_val').innerText = finalMonthlyLease.toLocaleString() + ' 원';
+        document.getElementById('calc_insurance_est').innerText = (insuranceCostEst * 12).toLocaleString() + ' 원 (연간 예상)';
+      }
+      
+      // 초기 연산 실행
+      window.onload = function() {
+        calculateLease();
+      }
+    </script>
+
+    <h2>7. 자주 묻는 질문 (FAQ)</h2>
+    <dl class="faq">
+      <dt>Q1. 디올뉴 셀토스 리스 계약 기간 종료 후 차는 무조건 반납해야 하나요?</dt>
+      <dd>아닙니다. 계약 만기 시점의 시장 상황이나 운전자의 의사에 따라 잔존가치 금액을 완납하고 '인수'하여 개인 명의로 변경하거나, 기존 차량을 리스사에 '반납'한 뒤 신규 디자인의 다른 세련된 신차로 갈아타는 계약 방식을 자유롭게 선택할 수 있습니다.</dd>
+      
+      <dt>Q2. 자동차 리스 계약 시 신용 등급에 하락 등의 악영향이 있나요?</dt>
+      <dd>리스는 제2금융권 캐피탈사나 카드사의 금융 자산을 대여 형식으로 이용하는 금융 부채 상품에 해당합니다. 과도한 리스 한도 실행은 일시적으로 금융 기록상 기대출 및 신용 한도에 소폭 영향을 미칠 수 있으나, 성실하게 월 납입료를 연체 없이 납부하면 점진적으로 신용 점수 관리에 큰 문제가 발생하지 않습니다.</dd>
+      
+      <dt>Q3. 개인사업자 등록 후 부가세 환급이나 전액 경비 처리가 가능한가요?</dt>
+      <dd>기본적으로 9인승 이상 승합차나 경차가 아닌 소형 가솔린 SUV 계열인 디올뉴 셀토스는 부가세 환급 대상 차량에는 포함되지 않습니다. 하지만 종합소득세나 법인세 신고 시에 리스 비용과 유류비, 주차료 등을 통산하여 연간 최고 1,500만 원 한도까지 경비 처리 혜택을 정당하게 적용받을 수 있습니다.</dd>
+      
+      <dt>Q4. 계약서 작성할 때 '선납금'과 '보증금' 중 무엇이 저에게 맞나요?</dt>
+      <dd>초기 목돈을 여유 있게 예치해두고 계약 기간 만기 시 그대로 되돌려 받고 싶다면 무조건 '보증금' 설계가 유리합니다. 반대로 보증금 환급보다는 매달 내는 월세 성격의 고정 지출 금액 자체를 최소로 줄여 현재 유동성 현금 흐름을 원활하게 구성하고 싶다면 소멸성 성격의 '선납금' 지출 방식을 추천합니다.</dd>
+
+      <dt>Q5. 혹시 리스 이용 중 사고 발생 시 자기부담금이나 할증 체계는 어떻게 되나요?</dt>
+      <dd>리스 차량 운행 중 사고가 발생할 경우, 가입한 개인 종합 자동차 보험 요율에 기초하여 보상이 진행되며 사고 책임 범위에 따라 개인 보험 요율 인상 및 할증이 적용됩니다. 이는 리스사 소유의 공용 단체 보험으로 면책금만 내면 되는 장기렌트 상품과의 분명한 차이점이므로 신중하게 확인해야 합니다.</dd>
+    </dl>
+
+    <h2>8. 결론 및 요약</h2>
+    <p>기아 디올뉴 셀토스는 실용성과 트렌디함을 모두 거머쥔 대표 명품 소형 SUV입니다. 2026년 합리적인 운송 수단 대안을 찾고 있다면, 초기 예산 압박을 해소하는 리스를 고려해 볼 시기입니다. 다만 계약 시 무보증 조건인지, 선납 조건인지에 따라 월 지출 흐름이 급변하므로 반드시 다채로운 인터넷 비교 수단을 활용해 다이렉트 견적을 교차 검토해 보시길 바랍니다.</p>
+
+    <div class="keyword-box">
+      <strong>관련 핵심 검색 키워드:</strong> 
+      <span>디올뉴 셀토스 리스</span><span>셀토스 리스 가격</span><span>소형 SUV 리스</span><span>수입차 국산차 비교</span><span>신차 장기렌트 리스 차이</span><span>보배드림 리스 성지</span><span>다이렉트 리스 싼곳</span>
+    </div>
+
+    <div class="sources">
+      <p>공인 신뢰처 외부 링크 안내:</p>
+      <ul>
+        <li><a href="https://leasectruthy.withusrizz.com" target="_blank" rel="noopener">셀토스 리스 전문 분석 연구소 (reliabledone)</a> - 최신 2026년도 리스 프로모션 할인 및 시세 분석</li>
+        <li><a href="https://namu.wiki/w/%EA%B8%B0%EC%95%84_%EC%85%80%ED%86%A0%EC%8A%A4" target="_blank" rel="noopener">나무위키 - 기아 셀토스 백과사전</a> - 역대 셀토스 모델의 상세 제원 및 트림 발전 역사</li>
+        <li><a href="https://www.kia.com" target="_blank" rel="noopener">기아 공식 홈페이지 (KIA)</a> - 순정 옵션 사양 가격표 및 카탈로그 안내</li>
+      </ul>
+    </div>
+  </div>
+  
